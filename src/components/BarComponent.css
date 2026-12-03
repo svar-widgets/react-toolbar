@@ -12,12 +12,12 @@
   padding: 2px 8px;
   background-color: var(--wx-background);
 }
-.wx-menu button {
+.wx-menu.wx-KVAsgMam button {
   width: 100%;
 }
-.wx-menu .wx-tb-element {
+.wx-menu.wx-KVAsgMam .wx-tb-element {
   align-self: stretch;
 }
-.wx-menu.wx-tb-element:hover {
+.wx-menu.wx-tb-element.wx-KVAsgMam:hover {
   background: var(--wx-background-alt);
 }

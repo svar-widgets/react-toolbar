@@ -1,3 +1,10 @@
+## 2.6.4
+
+### Fixes
+
+- Line breaks in item tooltips are not applied
+- Toolbar styles affect buttons and dropdowns outside the toolbar
+
 ## 2.6.2
 
 ### Fixes

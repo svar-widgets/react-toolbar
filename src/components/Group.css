@@ -27,13 +27,13 @@
   justify-content: center;
   width: 100%;
 }
-.wx-tb-group .wx-dropdown {
+.wx-tb-group.wx-wSVFAGym .wx-dropdown {
   overflow: inherit;
 }
 .wx-column.wx-wSVFAGym {
   align-items: stretch;
 }
-.wx-column .wx-tb-element {
+.wx-column.wx-wSVFAGym .wx-tb-element {
   align-self: stretch;
 }
 .wx-tb-body.wx-wSVFAGym {
